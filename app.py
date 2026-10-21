@@ -56,6 +56,7 @@ DEFAULT_PULSE_PATH = "/pulse_receiver"
 # Each target is a separate list item.
 DEFAULT_FORWARD_URLS = [
     "https://exercise-go9d.onrender.com",
+    "https://tomorrow-au2q.onrender.com",
     "https://tomorrow-personal-app.onrender.com",
     "https://breathe-5006.onrender.com",
     "https://church-i0im.onrender.com",
