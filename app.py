@@ -80,6 +80,7 @@ DEFAULT_FORWARD_URLS = [
     "https://toror-technology.onrender.com",
     "https://otravel-bleg.onrender.com",
     "https://choices-6ej4.onrender.com",
+    "https://travel.trorinovationstech.co.ke,"
 ]
 
 
